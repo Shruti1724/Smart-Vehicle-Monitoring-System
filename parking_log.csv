@@ -1,0 +1,14 @@
+Plate,State Code,State,Vehicle Type,Entry Time,Exit Time,Duration (mins),Action
+JV,,Unknown,Car,2026-04-23 22:58:07,,,Entry
+ZMI,,Unknown,Car,2026-04-23 23:06:50,,,Entry
+JV,,Unknown,Car,2026-04-23 23:07:16,,,Entry
+Unreadable,,Unknown,Bike,2026-04-23 23:16:44,,,Entry
+MH20EE7602,,Maharashtra,Bike,2026-04-23 23:17:17,,,Entry
+Unreadable,,Unknown,Bike,2026-04-23 23:18:03,,,Entry
+Unreadable,,Unknown,Bike,2026-04-23 23:18:59,,,Entry
+Unreadable,,Unknown,Car,2026-04-23 23:21:21,,,Entry
+Unreadable,,Unknown,Car,2026-04-23 23:22:58,,,Entry
+MH01B400730,,Maharashtra,Car,2026-04-23 23:23:46,,,Entry
+13024731,,Unknown,Car,2026-04-23 23:28:42,,,Entry
+FR160H0999,,Unknown,Car,2026-04-23 23:29:53,,,Entry
+FR160H0999,,Unknown,Car,2026-04-23 23:30:12,2026-04-24 00:28:12,58.0,Exit
